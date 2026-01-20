@@ -1,0 +1,321 @@
+{
+    "Category": {
+        "cat1": {
+            "name": "Fruits",
+            "img_url": "cat_fruits",
+            "type": "fruit"
+        },
+        "cat2": {
+            "name": "Vegetables",
+            "img_url": "cat_veg",
+            "type": "veg"
+        },
+        "cat3": {
+            "name": "Dairy",
+            "img_url": "cat_dairy",
+            "type": "dairy"
+        },
+        "cat4": {
+            "name": "Snacks",
+            "img_url": "lays",
+            "type": "snacks"
+        },
+        "cat5": {
+            "name": "Bakery",
+            "img_url": "cat_bakery",
+            "type": "bakery"
+        },
+        "cat6": {
+            "name": "Drinks",
+            "img_url": "colddrink1",
+            "type": "drinks"
+        },
+        "cat7": {
+            "name": "Juices",
+            "img_url": "juice",
+            "type": "juice"
+        }
+    },
+    "PopularProducts": {
+        "prod1": {
+            "name": "Red Apples",
+            "description": "Fresh and sweet organic red apples.",
+            "rating": "4.8",
+            "discount": "$2.5 / kg",
+            "type": "fruit",
+            "img_url": "apple"
+        },
+        "prod2": {
+            "name": "Bananas",
+            "description": "Ripe and yellow energy-packed bananas.",
+            "rating": "4.6",
+            "discount": "$1.5 / dozen",
+            "type": "fruit",
+            "img_url": "banana"
+        },
+        "prod3": {
+            "name": "Fresh Broccoli",
+            "description": "Green and crunchy organic broccoli.",
+            "rating": "4.5",
+            "discount": "$3.0 / kg",
+            "type": "veg",
+            "img_url": "braoklee"
+        },
+        "prod4": {
+            "name": "Premium Biscuits",
+            "description": "Crunchy tea-time biscuits.",
+            "rating": "4.3",
+            "discount": "$1.0",
+            "type": "snacks",
+            "img_url": "buiscuits"
+        },
+        "prod5": {
+            "name": "Chocolate Cookies",
+            "description": "Rich chocolate chip cookies.",
+            "rating": "4.7",
+            "discount": "$1.5",
+            "type": "snacks",
+            "img_url": "buiscuitss"
+        },
+        "prod6": {
+            "name": "Celebration Cake",
+            "description": "Perfect cake for your special moments.",
+            "rating": "4.9",
+            "discount": "$20.0",
+            "type": "bakery",
+            "img_url": "cake"
+        },
+        "prod7": {
+            "name": "Strawberry Delight",
+            "description": "Creamy strawberry flavoured cake.",
+            "rating": "4.8",
+            "discount": "$18.0",
+            "type": "bakery",
+            "img_url": "cake1"
+        },
+        "prod8": {
+            "name": "Dark Forest Cake",
+            "description": "Intense chocolate and cream cake.",
+            "rating": "4.9",
+            "discount": "$22.0",
+            "type": "bakery",
+            "img_url": "cake3"
+        },
+        "prod9": {
+            "name": "Fresh Carrots",
+            "description": "Sweet and healthy orange carrots.",
+            "rating": "4.7",
+            "discount": "$1.2 / kg",
+            "type": "veg",
+            "img_url": "carrots"
+        },
+        "prod10": {
+            "name": "Soft Drink",
+            "description": "Generic refreshing soft drink.",
+            "rating": "4.2",
+            "discount": "$1.0",
+            "type": "drinks",
+            "img_url": "colddrink"
+        },
+        "prod11": {
+            "name": "Pepsi",
+            "description": "Refreshing pepsi cola.",
+            "rating": "4.7",
+            "discount": "$1.2",
+            "type": "drinks",
+            "img_url": "colddrink1"
+        },
+        "prod12": {
+            "name": "Coca Cola",
+            "description": "Classic coke taste.",
+            "rating": "4.8",
+            "discount": "$1.2",
+            "type": "drinks",
+            "img_url": "colddrink2"
+        },
+        "prod13": {
+            "name": "Drinks Assorted",
+            "description": "Vibrant mix of various soft drinks.",
+            "rating": "4.4",
+            "discount": "$5.0 / Pack",
+            "type": "drinks",
+            "img_url": "colddrinks"
+        },
+        "prod14": {
+            "name": "Mountain Dew",
+            "description": "Feel the dew with this energizing drink.",
+            "rating": "4.6",
+            "discount": "$1.3",
+            "type": "drinks",
+            "img_url": "dew"
+        },
+        "prod15": {
+            "name": "Glazed Donuts",
+            "description": "Sweet and soft donuts with topping.",
+            "rating": "4.7",
+            "discount": "$3.5 / box",
+            "type": "bakery",
+            "img_url": "donuts"
+        },
+        "prod16": {
+            "name": "Fruit Basket",
+            "description": "Assorted fresh seasonal fruits.",
+            "rating": "4.8",
+            "discount": "$10.0",
+            "type": "fruit",
+            "img_url": "fuites1"
+        },
+        "prod17": {
+            "name": "Fresh Juice",
+            "description": "Natural fruit juice without preservatives.",
+            "rating": "4.5",
+            "discount": "$2.0",
+            "type": "juice",
+            "img_url": "juice"
+        },
+        "prod18": {
+            "name": "Orange Juice",
+            "description": "Zesty 100% orange juice.",
+            "rating": "4.6",
+            "discount": "$2.5",
+            "type": "juice",
+            "img_url": "juice1"
+        },
+        "prod19": {
+            "name": "Mixed Juice",
+            "description": "Refreshing blend of various fruits.",
+            "rating": "4.5",
+            "discount": "$2.8",
+            "type": "juice",
+            "img_url": "juice2"
+        },
+        "prod20": {
+            "name": "Apple Juice",
+            "description": "Clear and sweet apple juice pack.",
+            "rating": "4.4",
+            "discount": "$2.2",
+            "type": "juice",
+            "img_url": "juice3"
+        },
+        "prod21": {
+            "name": "Lays Salted",
+            "description": "Classic salted potato chips.",
+            "rating": "4.6",
+            "discount": "$0.5",
+            "type": "snacks",
+            "img_url": "lays"
+        },
+        "prod22": {
+            "name": "Lays Spicy",
+            "description": "Hot and spicy flavored potato chips.",
+            "rating": "4.5",
+            "discount": "$0.5",
+            "type": "snacks",
+            "img_url": "lays2"
+        },
+        "prod23": {
+            "name": "Lays Masala",
+            "description": "Desi masala flavored potato chips.",
+            "rating": "4.4",
+            "discount": "$0.5",
+            "type": "snacks",
+            "img_url": "lays3"
+        },
+        "prod24": {
+            "name": "Fresh Lemons",
+            "description": "Tangy yellow lemons for your needs.",
+            "rating": "4.3",
+            "discount": "$1.0 / Pack",
+            "type": "fruit",
+            "img_url": "lemon"
+        },
+        "prod25": {
+            "name": "Juicy Mangoes",
+            "description": "King of fruits - sweet and seasonal.",
+            "rating": "4.9",
+            "discount": "$4.5 / kg",
+            "type": "fruit",
+            "img_url": "mango"
+        },
+        "prod26": {
+            "name": "Fresh Milk",
+            "description": "Pure and healthy farm milk.",
+            "rating": "4.7",
+            "discount": "$1.8 / litre",
+            "type": "dairy",
+            "img_url": "milk"
+        },
+        "prod27": {
+            "name": "Olpers Milk",
+            "description": "Premium UHT processed milk pack.",
+            "rating": "4.8",
+            "discount": "$1.5",
+            "type": "dairy",
+            "img_url": "milkolpers"
+        },
+        "prod28": {
+            "name": "Milk Pack Classic",
+            "description": "Delicious processed milk.",
+            "rating": "4.6",
+            "discount": "$1.4",
+            "type": "dairy",
+            "img_url": "milkpack"
+        },
+        "prod29": {
+            "name": "Dairy Cream Milk",
+            "description": "Thick and creamy dairy milk.",
+            "rating": "4.7",
+            "discount": "$1.6",
+            "type": "dairy",
+            "img_url": "milkpackk"
+        },
+        "prod30": {
+            "name": "Mint Margarita",
+            "description": "Refreshing mint and lemon juice blend.",
+            "rating": "4.8",
+            "discount": "$3.0",
+            "type": "juice",
+            "img_url": "mint_juice"
+        },
+        "prod31": {
+            "name": "Mixed Berry Bowl",
+            "description": "Diverse mix of forest fruits.",
+            "rating": "4.7",
+            "discount": "$8.0",
+            "type": "fruit",
+            "img_url": "mix_fruits"
+        },
+        "prod32": {
+            "name": "Pomegranate",
+            "description": "Healthy red rubies from the orchard.",
+            "rating": "4.8",
+            "discount": "$5.0 / kg",
+            "type": "fruit",
+            "img_url": "pimigrant"
+        },
+        "prod33": {
+            "name": "Organic Pumpkin",
+            "description": "Fresh large pumpkin for cooking.",
+            "rating": "4.2",
+            "discount": "$2.5",
+            "type": "veg",
+            "img_url": "punfkin"
+        },
+        "prod34": {
+            "name": "Veggies Platter",
+            "description": "Healthy selection of sliced vegetables.",
+            "rating": "4.6",
+            "discount": "$4.0",
+            "type": "veg",
+            "img_url": "vegis2"
+        },
+        "prod35": {
+            "name": "Garden Mix",
+            "description": "Fresh organic garden vegetable selection.",
+            "rating": "4.5",
+            "discount": "$3.5",
+            "type": "veg",
+            "img_url": "vegitables1"
+        }
+    }
+}

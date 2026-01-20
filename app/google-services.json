@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "848520337771",
+    "project_id": "groceryappproject-caf25",
+    "storage_bucket": "groceryappproject-caf25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848520337771:android:8e78293629a29603c3142e",
+        "android_client_info": {
+          "package_name": "com.example.groceryapp_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "848520337771-4ngujrvg12drmd3p2k34ifiiub827pjf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.groceryapp_project",
+            "certificate_hash": "bf1baa75dc24399f23d9a67168b30f84d009884b"
+          }
+        },
+        {
+          "client_id": "848520337771-0s3rkp4rfto821rv2plt4khh4qv88fdh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAUEh23HV2m0t_0mjfWRUmgzoT17WdvQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "848520337771-0s3rkp4rfto821rv2plt4khh4qv88fdh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
